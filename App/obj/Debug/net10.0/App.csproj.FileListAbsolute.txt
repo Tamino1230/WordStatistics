@@ -1,0 +1,16 @@
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\bin\Debug\net10.0\App.exe
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\bin\Debug\net10.0\App.deps.json
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\bin\Debug\net10.0\App.runtimeconfig.json
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\bin\Debug\net10.0\App.dll
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\bin\Debug\net10.0\App.pdb
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\App.AssemblyInfoInputs.cache
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\App.AssemblyInfo.cs
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\App.csproj.CoreCompileInputs.cache
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\App.sourcelink.json
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\App.dll
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\refint\App.dll
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\App.pdb
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\App.genruntimeconfig.cache
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\ref\App.dll
+C:\Users\TAMR\OneDrive - Doppelmayr Seilbahnen GmbH\Roidinger\Dev\WordStatistics\App\obj\Debug\net10.0\App.csproj.Up2Date

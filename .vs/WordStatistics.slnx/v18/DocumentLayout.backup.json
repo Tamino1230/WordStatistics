@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TAMR\\OneDrive - Doppelmayr Seilbahnen GmbH\\Roidinger\\Dev\\WordStatistics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C0F928A-B28D-D207-D239-598F22CCD0B7}|App\\App.csproj|c:\\users\\tamr\\onedrive - doppelmayr seilbahnen gmbh\\roidinger\\dev\\wordstatistics\\app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C0F928A-B28D-D207-D239-598F22CCD0B7}|App\\App.csproj|solutionrelative:app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C0F928A-B28D-D207-D239-598F22CCD0B7}|App\\App.csproj|c:\\users\\tamr\\onedrive - doppelmayr seilbahnen gmbh\\roidinger\\dev\\wordstatistics\\app\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{6C0F928A-B28D-D207-D239-598F22CCD0B7}|App\\App.csproj|solutionrelative:app\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C0F928A-B28D-D207-D239-598F22CCD0B7}|App\\App.csproj|c:\\users\\tamr\\onedrive - doppelmayr seilbahnen gmbh\\roidinger\\dev\\wordstatistics\\app\\data\\hello.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6C0F928A-B28D-D207-D239-598F22CCD0B7}|App\\App.csproj|solutionrelative:app\\data\\hello.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C0F928A-B28D-D207-D239-598F22CCD0B7}|App\\App.csproj|c:\\users\\tamr\\onedrive - doppelmayr seilbahnen gmbh\\roidinger\\dev\\wordstatistics\\app\\io\\csvreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C0F928A-B28D-D207-D239-598F22CCD0B7}|App\\App.csproj|solutionrelative:app\\io\\csvreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\TAMR\\OneDrive - Doppelmayr Seilbahnen GmbH\\Roidinger\\Dev\\WordStatistics\\App\\.gitignore",
+              "RelativeDocumentMoniker": "App\\.gitignore",
+              "ToolTip": "C:\\Users\\TAMR\\OneDrive - Doppelmayr Seilbahnen GmbH\\Roidinger\\Dev\\WordStatistics\\App\\.gitignore",
+              "RelativeToolTip": "App\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-09T13:41:41.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "hello.csv",
+              "DocumentMoniker": "C:\\Users\\TAMR\\OneDrive - Doppelmayr Seilbahnen GmbH\\Roidinger\\Dev\\WordStatistics\\App\\Data\\hello.csv",
+              "RelativeDocumentMoniker": "App\\Data\\hello.csv",
+              "ToolTip": "C:\\Users\\TAMR\\OneDrive - Doppelmayr Seilbahnen GmbH\\Roidinger\\Dev\\WordStatistics\\App\\Data\\hello.csv",
+              "RelativeToolTip": "App\\Data\\hello.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-12-09T13:41:26.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TAMR\\OneDrive - Doppelmayr Seilbahnen GmbH\\Roidinger\\Dev\\WordStatistics\\App\\Program.cs",
+              "RelativeDocumentMoniker": "App\\Program.cs",
+              "ToolTip": "C:\\Users\\TAMR\\OneDrive - Doppelmayr Seilbahnen GmbH\\Roidinger\\Dev\\WordStatistics\\App\\Program.cs",
+              "RelativeToolTip": "App\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T13:40:44.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CsvReader.cs",
+              "DocumentMoniker": "C:\\Users\\TAMR\\OneDrive - Doppelmayr Seilbahnen GmbH\\Roidinger\\Dev\\WordStatistics\\App\\IO\\CsvReader.cs",
+              "RelativeDocumentMoniker": "App\\IO\\CsvReader.cs",
+              "ToolTip": "C:\\Users\\TAMR\\OneDrive - Doppelmayr Seilbahnen GmbH\\Roidinger\\Dev\\WordStatistics\\App\\IO\\CsvReader.cs",
+              "RelativeToolTip": "App\\IO\\CsvReader.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T13:40:12.98Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
