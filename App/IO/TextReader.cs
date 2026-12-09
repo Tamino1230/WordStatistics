@@ -28,8 +28,8 @@ public static class TextReader
 
                 for (int i = 0; i < split.Length; i++)
                 {
-                    string word = Normalize(split[i]); // to lower
-                                                   // or not to lower?
+                    string word = Normalize(split[i]);
+
                     if (words.TryGetValue(word, out int temp))
                         words[word] = temp + 1;
                     else
